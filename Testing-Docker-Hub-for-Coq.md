@@ -53,6 +53,7 @@
 ## How to trigger the build (for stable images)
 - Excerpt of the chosen configuration on Docker Hub:  
   ![Docker Hub config](./images/Screenshot_Docker_Hub_coq_stable_images.png)
+- Reminder: the syntax of [Docker tags names](https://github.com/docker/distribution/blob/master/reference/regexp.go#L36-L37) is very limited
 - One can rebuild an image (e.g. if the main `Dockerfile` in `master`
   has been changed, or if the previous build of the branch failed)
   just by force-pushing the considered branch.
