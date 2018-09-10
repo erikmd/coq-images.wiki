@@ -58,7 +58,7 @@
   has been changed, or if the previous build of the branch failed)
   just by force-pushing the considered branch.
 
-## How to trigger the build (for a MathComp dev image)
+## How to trigger the build (for a mathcomp `dev` image − untested)
 - Assuming the same layout (a GitHub repo dedicated to Docker):
 - Have a branch `dev` with a mathcomp.dev compatible `Dockerfile`
 - Corresponding Docker Hub configuration (not yet tested):  
