@@ -53,7 +53,7 @@
 
 ## How to trigger the build (for stable images)
 - Excerpt of the chosen configuration on Docker Hub:  
-  ![Docker Hub config](./images/Screenshot_Docker_Hub_coq_stable_images.png)
+  [![Docker Hub config](./images/Screenshot_Docker_Hub_coq_stable_images.png)](./images/Screenshot_Docker_Hub_coq_stable_images.png)
 - Reminder: the syntax of [Docker tags names](https://github.com/docker/distribution/blob/master/reference/regexp.go#L36-L37) is very limited
 - One can rebuild an image (e.g. if the main `Dockerfile` in `master`
   has been changed, or if the previous build of the branch failed)
@@ -63,7 +63,7 @@
 - Assuming the same layout (a GitHub repo dedicated to Docker):
 - Have a branch `dev` with a mathcomp.dev compatible `Dockerfile`
 - Corresponding Docker Hub configuration (not yet tested):  
-  ![Docker Hub dev config](./images/Screenshot_Docker_Hub_mathcomp-dev.png)
+  [![Docker Hub dev config](./images/Screenshot_Docker_Hub_mathcomp-dev.png)](./images/Screenshot_Docker_Hub_mathcomp-dev.png)
 - Add in the GitHub MathComp repo a Travis job, that runs only in the
   master branch, and send an HTTP POST request to Docker Hub to
   re-trigger the build of the dev Docker image
@@ -71,7 +71,7 @@
   Travis CI or directly stored among its private environment
   variables)
 - Excerpt of the Docker Hub triggers configuration to be activated:  
-  ![Docker Hub triggers config](./images/Screenshot_Docker_Hub_Triggers_to_activate.png)
+  [![Docker Hub triggers config](./images/Screenshot_Docker_Hub_Triggers_to_activate.png)](./images/Screenshot_Docker_Hub_Triggers_to_activate.png)
 
 ## How to use such images in Travis CI for a custom Coq project
 - Example of use: [validsdp's
