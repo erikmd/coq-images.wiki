@@ -15,7 +15,7 @@
   code repo
 - It actually seems better, at least for stable images, to use a
   separate GitHub only dedicated to storing the `Dockerfile`s
-- In particular here, the two files at stake are [coq/Dockerfile](https://github.com/erikmd/coq-images/blob/master/coq/Dockerfile) and [mathcomp/Dockerfile](https://github.com/erikmd/coq-images/blob/master/coq/Dockerfile)
+- In particular here, the two files at stake are [coq/Dockerfile](https://github.com/erikmd/coq-images/blob/master/coq/Dockerfile) and [mathcomp/Dockerfile](https://github.com/erikmd/coq-images/blob/master/mathcomp/Dockerfile)
 
 ## Base image
 - Chosen: `debian:9` (the same distribution chosen in
