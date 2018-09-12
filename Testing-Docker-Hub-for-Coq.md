@@ -28,7 +28,7 @@
   `git commit [--amend …] && git push --force-with-lease` in the repo
   dedicated to the `Dockerfile`s, rather than adding a commit in the
   main source code repo.
-- In particular here, the two files at stake are [coq/Dockerfile](https://github.com/erikmd/coq-images/blob/master/coq/Dockerfile) and [mathcomp/Dockerfile](https://github.com/erikmd/coq-images/blob/master/mathcomp/Dockerfile)
+- The present repo follows this idea, and the two files at stake are [coq/Dockerfile](https://github.com/erikmd/coq-images/blob/master/coq/Dockerfile) and [mathcomp/Dockerfile](https://github.com/erikmd/coq-images/blob/master/mathcomp/Dockerfile)
 
 ## Base image
 - Chosen: `debian:9` (the same distribution chosen in
