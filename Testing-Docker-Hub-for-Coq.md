@@ -14,7 +14,20 @@
 - Some projects choose to add the `Dockerfile` directly in the main
   code repo
 - It actually seems better, at least for stable images, to use a
-  separate GitHub only dedicated to storing the `Dockerfile`s
+  separate GitHub only dedicated to storing the `Dockerfile`s.
+  Indeed, despite the fact the "underlying upstream code" is frozen
+  for these images, we may want to trigger a rebuild of the images:
+    - either to benefit from the security updates of the chosen Linux
+      distribution;
+    - or to improve the Docker image by adding an APT-or-so package;
+    - or to fix a pseudo-compilation bug that may occur if there is a
+      network issue, e.g. in
+      [this build](https://hub.docker.com/r/erikmd/coq/builds/bnvuvdkaufm9wxwydvrfrh/).
+
+  In this case it is easier to do a
+  `git commit [--amend …] && git push --force-with-lease` in the repo
+  dedicated to the `Dockerfile`s, rather than adding a commit in the
+  main source code repo.
 - In particular here, the two files at stake are [coq/Dockerfile](https://github.com/erikmd/coq-images/blob/master/coq/Dockerfile) and [mathcomp/Dockerfile](https://github.com/erikmd/coq-images/blob/master/mathcomp/Dockerfile)
 
 ## Base image
