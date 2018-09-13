@@ -99,4 +99,5 @@
   .travis.yml](https://github.com/validsdp/validsdp/blob/master/.travis.yml)
 
 ## Additional things to be considered
+- Add a `CMD` directive to automatically run a Coq top-level?
 - Support of [OPAM 2](http://opam.ocaml.org/blog/opam-2-0-0-repo-upgrade-roadmap/#So-what-will-happen-on-September-17th)
