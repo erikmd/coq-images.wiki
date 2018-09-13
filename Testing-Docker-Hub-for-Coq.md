@@ -18,7 +18,8 @@
   Indeed, despite the fact the "underlying upstream code" is frozen
   for these images, we may want to trigger a rebuild of the images:
     - either to benefit from the security updates of the chosen Linux
-      distribution [(see also the remark below)](#remark)
+      distribution  
+      [(see also the remark below)](#remark)
     - or to improve the Docker image by adding an APT-or-so package;
     - or to fix a pseudo-compilation bug that may occur if there is a
       network issue, e.g. in
