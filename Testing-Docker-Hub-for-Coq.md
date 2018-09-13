@@ -50,7 +50,7 @@
 - Con: with the free plan, only 1 parallel build 
 
 ## Creation of a Docker Hub repo
-- Chosen repo type: automated build
+- Chosen repo type for stable images: automated build
 - Pro: The main advantage of such repos is that each published image
   is associated with its source Dockerfile
 - This means one cannot manually push images built in other platforms
@@ -73,18 +73,26 @@
   just by force-pushing the considered branch.
 
 ## How to trigger the build (for a mathcomp `dev` image − untested)
-- Assuming the same layout (a GitHub repo dedicated to Docker):
-- Have a branch `dev` with a mathcomp.dev compatible `Dockerfile`
-- Corresponding Docker Hub configuration (not yet tested):  
-  [![Docker Hub dev config](./images/Screenshot_Docker_Hub_mathcomp-dev.png)](./images/Screenshot_Docker_Hub_mathcomp-dev.png)
-- Add in the GitHub MathComp repo a Travis job, that runs only in the
-  master branch, and send an HTTP POST request to Docker Hub to
-  re-trigger the build of the dev Docker image
-- (The Docker Hub token should be encrypted with the public key of
-  Travis CI or directly stored among its private environment
-  variables)
-- Excerpt of the Docker Hub triggers configuration to be activated:  
-  [![Docker Hub triggers config](./images/Screenshot_Docker_Hub_Triggers_to_activate.png)](./images/Screenshot_Docker_Hub_Triggers_to_activate.png)
+- To benefit from the Docker infrastructure directly in the mathcomp
+  Travis CI config (and avoid compiling mathcomp twice, once in the CI
+  and another time in Docker Hub or so), one could replace the
+  standard Travis CI build of mathcomp-dev with a Docker build in
+  Travis CI such that, in case of success, the Docker image is pushed
+  to the Docker registry.
+- This approach would be of course incompatible with the automated
+  build feature of Docker Hub (that prevents from manually pushing a
+  Docker image from the outside).
+- So there would be two possible solutions: only use a single Docker
+  Hub repo in manual mode; or rather use 2 Docker Hub repos, e.g.:
+  - mathcomp/mathcomp:1.7.0 (in automated build mode)
+  - mathcomp/mathcomp-dev:latest (in manual mode)
+- In this case, it is unneeded to put the corresponding `Dockerfile`
+  in a separated repo, nor send a HTTP POST request to Docker Hub to
+  trigger the `dev` build, as it will be directly handled by the CI
+  with the latest version of the sources.
+- (As usual, the tokens that may be required to communicate with the
+  external service should be encrypted or directly stored among the
+  Travis CI private environment variables.)
 
 ## How to use such images in Travis CI for a custom Coq project
 - Example of use: [validsdp's
