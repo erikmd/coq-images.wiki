@@ -72,7 +72,7 @@
   has been changed, or if the previous build of the branch failed)
   just by force-pushing the considered branch.
 
-## How to trigger the build (for a mathcomp `dev` image − untested)
+## How to trigger the build (for a mathcomp-dev image - untested)
 - To benefit from the Docker infrastructure directly in the mathcomp
   Travis CI config (and avoid compiling mathcomp twice, once in the CI
   and another time in Docker Hub or so), one could replace the
