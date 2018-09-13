@@ -89,5 +89,3 @@
 ## How to use such images in Travis CI for a custom Coq project
 - Example of use: [validsdp's
   .travis.yml](https://github.com/validsdp/validsdp/blob/master/.travis.yml)
-- (This config builds upon previous experiments of mine gathered in
-  <https://github.com/erikmd/docker-travis-demo>)
