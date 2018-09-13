@@ -18,7 +18,7 @@
   Indeed, despite the fact the "underlying upstream code" is frozen
   for these images, we may want to trigger a rebuild of the images:
     - either to benefit from the security updates of the chosen Linux
-      distribution;
+      distribution [(see also the remark below)](#remark)
     - or to improve the Docker image by adding an APT-or-so package;
     - or to fix a pseudo-compilation bug that may occur if there is a
       network issue, e.g. in
@@ -57,6 +57,11 @@
   to a Docker Hub automated-build repo.
 - See also the doc:
   <https://docs.docker.com/docker-hub/builds/#add-and-run-a-new-build>
+
+### Remark
+Docker Hub also supports the automatic rebuild of children images
+to address the issue of taking security updates into account:  
+[![Docker Hub repository links](./images/Screenshot_Docker_Hub_repository_links.png)](./images/Screenshot_Docker_Hub_repository_links.png)
 
 ## Repository layout
 - A seemingly common layout for such `Dockerfile`s Git repos is:
