@@ -97,3 +97,6 @@
 ## How to use such images in Travis CI for a custom Coq project
 - Example of use: [validsdp's
   .travis.yml](https://github.com/validsdp/validsdp/blob/master/.travis.yml)
+
+## Additional things to be considered
+- Support of [OPAM 2](http://opam.ocaml.org/blog/opam-2-0-0-repo-upgrade-roadmap/#So-what-will-happen-on-September-17th)
