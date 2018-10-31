@@ -108,7 +108,8 @@ to address the issue of taking security updates into account:
 - Example of use: [validsdp's
   .travis.yml](https://github.com/validsdp/validsdp/blob/master/.travis.yml)
 
-## Additional things that have been implemented
+## Additional things that have been implemented in [docker-coq](https://github.com/coq-community/docker-coq/)
 - Add the `coq-bignums` opam package
 - Add an `ENTRYPOINT` and a `CMD` directive
 - Support of [OPAM 2](http://opam.ocaml.org/blog/opam-2-0-0-repo-upgrade-roadmap/#So-what-will-happen-on-September-17th)
+- See also https://github.com/coq/coq/issues/7753
