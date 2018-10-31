@@ -78,6 +78,8 @@ to address the issue of taking security updates into account:
   has been changed, or if the previous build of the branch failed)
   just by force-pushing the considered branch.
 
+**Update (2018-10-31):** the configuration above is not compatible with the [repository links](https://docs.docker.com/docker-hub/builds/#repository-links) feature, which [requires that build rules don't contain regexps](https://github.com/docker/hub-feedback/issues/518#issuecomment-166698973).  
+
 ## How to trigger the build (for a mathcomp-dev image - untested)
 - To benefit from the Docker infrastructure directly in the mathcomp
   Travis CI config (and avoid compiling mathcomp twice, once in the CI
@@ -99,6 +101,8 @@ to address the issue of taking security updates into account:
 - (As usual, the tokens that may be required to communicate with the
   external service should be encrypted or directly stored among the
   Travis CI private environment variables.)
+
+**Update (2018-10-31):** As another possible solution, the `mathcomp/mathcomp:1.7.0_coq-dev` build could be automatically started using the [repository links](https://docs.docker.com/docker-hub/builds/#repository-links) feature, after the nightly build of `coqorg/coq:dev`.
 
 ## How to use such images in Travis CI for a custom Coq project
 - Example of use: [validsdp's
