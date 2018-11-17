@@ -70,6 +70,8 @@ to address the issue of taking security updates into account:
   - Several **branches** (rather than **tags**) that derive from
     `master` and that can be force-pushed
 
+**Update (2018-11-17):** I have developed a dedicated python3 tool to help maintaining one such Git repository: [docker-hub-helper](https://github.com/erikmd/docker-hub-helper) (for example, it suffices to run `dhh rebase --all --repo=.` to rebase all local branches of the considered repository on `master`).
+
 ## How to trigger the build (for stable images)
 - Excerpt of the chosen configuration on Docker Hub:  
   [![Docker Hub config](./images/Screenshot_Docker_Hub_coq_stable_images.png)](./images/Screenshot_Docker_Hub_coq_stable_images.png)
