@@ -109,6 +109,7 @@ to address the issue of taking security updates into account:
 ## How to use such images in Travis CI for a custom Coq project
 - Example of use: [validsdp's
   .travis.yml](https://github.com/validsdp/validsdp/blob/master/.travis.yml)
+- Other example (using [docker-coq](https://github.com/coq-community/docker-coq/)): https://github.com/coq-community/paramcoq
 
 ## Additional things that have been implemented in [docker-coq](https://github.com/coq-community/docker-coq/)
 - Add the `coq-bignums` opam package
